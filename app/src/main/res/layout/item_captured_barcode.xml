@@ -1,0 +1,21 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="100dp"
+    android:layout_height="50dp"
+    android:layout_margin="4dp">
+
+    <ImageView
+        android:id="@+id/image_barcode"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="Barcode image"/>
+
+    <ImageView
+        android:id="@+id/image_status"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="end"
+        android:layout_margin="4dp"
+        android:src="@drawable/baseline_check_circle_outline_24"
+    android:contentDescription="Scan status" />
+</FrameLayout>

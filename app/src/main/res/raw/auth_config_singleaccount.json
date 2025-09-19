@@ -1,0 +1,15 @@
+{
+  "client_id" : "e2d6549e-f6fe-4398-895f-1b79d5bee3fa",
+  "authorization_user_agent" : "DEFAULT",
+  "account_mode" : "SINGLE",
+  "redirect_uri" : "msauth://com.example.mizuho/c%2BQjdQuPqcBgWOasRPfcgpOC0zQ%3D",
+  "authorities" : [
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADMyOrg",
+        "tenant_id": "1d164915-56c6-4cd4-a809-e375ee0298d7"
+      }
+    }
+  ]
+}
